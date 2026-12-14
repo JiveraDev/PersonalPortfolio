@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="A case study of iPawcus, a capstone platform connecting pet owners and veterinary clinic teams.">
+  <title>iPawcus Case Study — JRIVERA</title>
+  <link rel="icon" type="image/png" sizes="64x64" href="assets/favicon.png">
+  <link rel="stylesheet" href="portfolio.css">
+  <script src="script.js" defer></script>
+</head>
+<body id="top" class="reference-case">
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <nav class="shell portfolio-masthead" aria-label="Main navigation">
+      <div class="masthead-start">
+        <a class="masthead-home" href="index.html">Home</a>
+        <a class="checkpoint" href="index.html#about">About</a>
+      </div>
+      <a class="masthead-logo" href="index.html" aria-label="JRIVERA home"><span aria-hidden="true">JR</span> JRIVERA</a>
+      <div class="masthead-end">
+        <a class="checkpoint" href="index.html#work">Work</a>
+        <a class="checkpoint" href="index.html#contact">Contact</a>
+        <button class="theme-toggle" type="button" data-theme-toggle hidden></button>
+      </div>
+    </nav>
+  </header>
+
+  <main id="main" class="shell">
+    <section class="case-hero" aria-labelledby="project-title">
+      <p class="eyebrow">Capstone project</p>
+      <div class="grid items-end gap-6 md:grid-cols-[1fr_0.8fr]">
+        <h1 id="project-title" class="display">iPawcus<span>.</span></h1>
+        <p class="case-lead">A veterinary care platform connecting pet owners and clinic teams from the first booking to the records that follow.</p>
+      </div>
+      <div class="case-meta flex flex-wrap items-center gap-x-12 gap-y-4">
+        <dl class="flex flex-wrap gap-x-10 gap-y-4">
+          <div><dt class="eyebrow">Focus</dt><dd>Pet care &amp; clinic operations</dd></div>
+          <div><dt class="eyebrow">Project stack</dt><dd>React, PHP, MySQL</dd></div>
+        </dl>
+        <a class="button button-primary" href="https://ipawcus.com/">Visit iPawcus</a>
+      </div>
+      <figure class="case-cover">
+        <img src="assets/landing-page.png" width="1832" height="1012" alt="iPawcus public homepage with pet-care information, clinic navigation, and a Book a visit button.">
+      </figure>
+    </section>
+
+    <section class="case-section grid gap-6 md:grid-cols-[0.65fr_1.35fr] lg:gap-12" aria-labelledby="challenge-title">
+      <h2 id="challenge-title">The challenge</h2>
+      <div class="case-prose">
+        <p>A clinic visit starts with an owner choosing a service and time. Once they arrive, the clinic needs to handle intake and the queue, and the vet needs access to the pet’s care history. iPawcus brings those steps into one system.</p>
+        <p>I led the capstone team. I set the scope, planned the care workflow from booking to follow-up records, and reviewed the work of each team member. I also built the front end of the public pages and the appointment calendar.</p>
+      </div>
+    </section>
+
+    <section id="care-workflow" class="case-section" aria-labelledby="workflow-title">
+      <div class="section-heading"><h2 id="workflow-title">The care workflow</h2></div>
+      <ol class="workflow grid gap-px sm:grid-cols-2 lg:grid-cols-4">
+        <li><h3>Register a pet</h3><p>Owners create a profile to manage their pet’s information.</p></li>
+        <li><h3>Book a visit</h3><p>Owners check appointment times by service, clinic, or veterinarian.</p></li>
+        <li><h3>Handle intake</h3><p>Clinic staff coordinate arrivals, queues, and billing.</p></li>
+        <li><h3>Record care</h3><p>Veterinarians review history and document diagnoses and prescriptions.</p></li>
+      </ol>
+    </section>
+
+    <section class="case-section" aria-labelledby="screens-title">
+      <div class="section-heading flex flex-wrap items-baseline justify-between gap-x-8 gap-y-3">
+        <h2 id="screens-title">Inside iPawcus</h2>
+        <p class="gallery-hint">Select a screenshot to enlarge it.</p>
+      </div>
+      <div class="screens grid gap-6 md:grid-cols-2">
+        <figure id="public-page">
+          <a class="screen-preview" href="assets/landing-page.png" data-screenshot aria-label="Enlarge the public landing page">
+            <img src="assets/landing-page.png" width="1832" height="1012" loading="lazy" alt="Public iPawcus landing page featuring clinic services and a booking call to action.">
+          </a>
+          <figcaption><strong>Public landing page</strong><span>Pet owners can find the booking action as soon as they land on the page. They can check openings before signing in.</span></figcaption>
+        </figure>
+        <figure id="appointment-calendar">
+          <a class="screen-preview" href="assets/booking-calendar.png" data-screenshot aria-label="Enlarge the appointment calendar">
+            <img src="assets/booking-calendar.png" width="1372" height="1007" loading="lazy" alt="iPawcus appointment calendar showing filters and available time slots alongside a month view.">
+          </a>
+          <figcaption><strong>Appointment calendar</strong><span>The calendar and time slots are shown together, so pet owners can compare days without leaving their service and clinic filters.</span></figcaption>
+        </figure>
+        <figure id="care-services">
+          <a class="screen-preview" href="assets/care-services.png" data-screenshot aria-label="Enlarge the clinic services page">
+            <img src="assets/care-services.png" width="1821" height="1002" loading="lazy" alt="The public services page with options for vet care, vaccinations, grooming, and online visits.">
+          </a>
+          <figcaption><strong>Clinic services</strong><span>Pet owners can browse services and start a booking from the same page.</span></figcaption>
+        </figure>
+        <figure id="owner-dashboard">
+          <a class="screen-preview" href="assets/pet-owner-dashboard.png" data-screenshot aria-label="Enlarge the pet owner dashboard">
+            <img src="assets/pet-owner-dashboard.png" width="1805" height="1005" loading="lazy" alt="The pet owner dashboard showing quick actions, pet records, and a booking calendar.">
+          </a>
+          <figcaption><strong>Pet owner dashboard</strong><span>Consultations, pet records, and the clinic queue are available from one dashboard.</span></figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="case-section grid gap-6 md:grid-cols-[0.65fr_1.35fr] lg:gap-12" aria-labelledby="outcome-title">
+      <h2 id="outcome-title">The result</h2>
+      <div class="case-prose">
+        <p>The capstone brought public booking, clinic operations, and veterinary records together. Pet owners can check openings before signing in, while clinic teams can manage appointments and document care.</p>
+        <p>As the lead, three choices shaped the result:</p>
+        <ul>
+          <li><strong>Booking first.</strong> The landing page shows the booking action at once, so an owner can check openings before signing in.</li>
+          <li><strong>One calendar view.</strong> The month view, the time slots, and the service and clinic filters sit on the same screen, so an owner can compare days without a new page.</li>
+          <li><strong>One dashboard.</strong> Consultations, pet records, and the clinic queue share a screen, so the owner and the clinic team see the same state.</li>
+        </ul>
+        <p>These choices keep the work of a visit in one place. The next step is to gather feedback from testers and add it here.</p>
+      </div>
+    </section>
+  </main>
+
+  <dialog id="screenshot-dialog" class="screenshot-dialog" aria-labelledby="screenshot-title">
+    <div class="dialog-bar flex items-center justify-between gap-4">
+      <h2 id="screenshot-title"></h2>
+      <form method="dialog"><button type="submit" class="button button-inverse">Close</button></form>
+    </div>
+    <img src="assets/landing-page.png" alt="">
+  </dialog>
+
+  <footer class="portfolio-footer">
+    <div class="shell">
+      <div class="portfolio-footer-top flex flex-wrap items-center justify-between gap-5">
+        <h2>Selected <em>work.</em></h2>
+        <a class="button button-primary" href="index.html#work">Back to portfolio</a>
+      </div>
+      <div class="portfolio-footer-bottom flex flex-wrap items-center justify-between gap-4">
+        <a class="masthead-logo" href="index.html" aria-label="JRIVERA home"><span aria-hidden="true">JR</span> JRIVERA</a>
+        <a class="nav-link" href="#top">Back to top</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

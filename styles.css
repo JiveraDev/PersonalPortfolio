@@ -1,0 +1,459 @@
+@import "tailwindcss";
+@import "./home.css";
+
+@layer base {
+  :root {
+    color-scheme: light;
+    --forest-shadow: #101d18;
+    --forest: #244b3a;
+    --sage: #5f8c6d;
+    --mist: #dfe8d9;
+    --cream: #f7f4ea;
+    --paper: var(--cream);
+    --ink: var(--forest-shadow);
+    --muted: var(--forest);
+    --line: color-mix(in srgb, var(--sage) 34%, var(--cream));
+    --accent: var(--forest);
+    --accent-fill: var(--mist);
+    --accent-ink: var(--forest-shadow);
+    --surface: color-mix(in srgb, var(--mist) 58%, var(--cream));
+    --raised: var(--mist);
+    --stage: var(--forest);
+    --stage-line: var(--sage);
+    --stage-text: var(--mist);
+    --canvas-glow: var(--mist);
+    --cta-bg: var(--forest);
+    --cta-ink: var(--cream);
+    --cta-hover: var(--forest-shadow);
+    --serif: Georgia, "Times New Roman", serif;
+  }
+
+  :root[data-theme="dark"] {
+    color-scheme: dark;
+    --paper: var(--forest-shadow);
+    --ink: var(--cream);
+    --muted: var(--mist);
+    --line: color-mix(in srgb, var(--sage) 42%, var(--forest-shadow));
+    --accent: var(--mist);
+    --surface: color-mix(in srgb, var(--forest) 48%, var(--forest-shadow));
+    --raised: var(--forest);
+    --canvas-glow: var(--forest);
+    --cta-bg: var(--mist);
+    --cta-ink: var(--forest-shadow);
+    --cta-hover: var(--cream);
+  }
+
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    background: radial-gradient(ellipse 52rem 43rem at 100% 2%, var(--canvas-glow), transparent 94%), var(--paper);
+    color: var(--ink);
+    font-family: "Segoe UI", Arial, sans-serif;
+    line-height: 1.5;
+  }
+
+  h1, h2, h3 {
+    font-weight: 650;
+    line-height: 1.05;
+    letter-spacing: -0.045em;
+  }
+
+  em {
+    font-family: var(--serif);
+    font-weight: 400;
+  }
+
+  :focus-visible {
+    outline: 3px solid var(--sage);
+    outline-offset: 5px;
+  }
+
+  ::selection {
+    background: var(--accent-fill);
+    color: var(--accent-ink);
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+  }
+
+  :root:has(.route-header) {
+    scroll-padding-top: 9.25rem;
+  }
+}
+
+@layer components {
+  .shell {
+    width: min(100% - clamp(2rem, 9vw, 9rem), 76rem);
+    margin-inline: auto;
+  }
+
+  .skip-link {
+    @apply fixed left-4 top-4 z-10 rounded-md px-4 py-3;
+    clip-path: inset(50%);
+    background: var(--accent-fill);
+    color: var(--accent-ink);
+  }
+
+  .skip-link:focus {
+    clip-path: none;
+  }
+
+  .site-header {
+    padding-top: clamp(0.875rem, 2.2vw, 1.75rem);
+  }
+
+  .route-header {
+    position: sticky;
+    top: 0;
+    z-index: 5;
+  }
+
+  .case-hero h1 span {
+    color: var(--accent);
+  }
+
+  .nav-link {
+    padding-block: 0.5rem;
+    font-size: 0.95rem;
+    font-weight: 600;
+    text-underline-offset: 0.3em;
+  }
+
+  .nav-link:hover {
+    text-decoration: underline;
+  }
+
+  .checkpoint {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.4rem;
+    min-height: 2.5rem;
+    padding: 0.35rem 0.65rem;
+    border: 1px solid transparent;
+    border-radius: 2rem;
+    font-size: 0.875rem;
+    font-weight: 650;
+  }
+
+  .checkpoint:hover,
+  .checkpoint[aria-current="location"] {
+    border-color: var(--line);
+    background: var(--raised);
+  }
+
+  .checkpoint span {
+    display: grid;
+    width: 0.8rem;
+    aspect-ratio: 1;
+    place-items: center;
+    border: 1px solid var(--muted);
+    border-radius: 50%;
+  }
+
+  .checkpoint[data-explored] span {
+    border-color: var(--accent-fill);
+    background: var(--accent-fill);
+  }
+
+  .checkpoint[data-explored] span::after {
+    width: 0.38rem;
+    height: 0.22rem;
+    transform: translateY(-0.025rem) rotate(-45deg);
+    border-bottom: 1px solid var(--accent-ink);
+    border-left: 1px solid var(--accent-ink);
+    content: "";
+  }
+
+  .checkpoint[aria-current="location"] span {
+    outline: 1px solid var(--accent);
+    outline-offset: 2px;
+  }
+
+  .theme-toggle:not([hidden]) {
+    display: inline-flex;
+    align-items: center;
+    justify-self: end;
+    gap: 0.55rem;
+    min-height: 2.5rem;
+    padding-inline: 0.8rem;
+    border: 1px solid var(--line);
+    border-radius: 2rem;
+    background: var(--paper);
+    cursor: pointer;
+    font-size: 0.875rem;
+    font-weight: 650;
+  }
+
+  .theme-toggle:hover {
+    border-color: var(--accent);
+  }
+
+  .theme-toggle::before {
+    width: 0.85rem;
+    aspect-ratio: 1;
+    border: 1px solid var(--accent);
+    border-radius: 50%;
+    background: linear-gradient(90deg, var(--accent) 50%, transparent 50%);
+    content: "";
+  }
+
+  .eyebrow {
+    font-family: "Cascadia Mono", Consolas, monospace;
+    font-size: 0.875rem;
+    font-weight: 600;
+    letter-spacing: 0.1em;
+    line-height: 1.4;
+    text-transform: uppercase;
+  }
+
+  .button {
+    @apply inline-flex min-h-11 w-fit items-center justify-center rounded-full border px-5 py-2.5 text-sm font-semibold;
+    transition: background-color 160ms ease, border-color 160ms ease;
+  }
+
+  .button-primary,
+  .button-inverse {
+    background: var(--cta-bg);
+    border-color: var(--cta-bg);
+    color: var(--cta-ink);
+  }
+
+  .button-primary:hover,
+  .button-inverse:hover {
+    background: var(--cta-hover);
+    border-color: var(--cta-hover);
+  }
+
+  .button-outline {
+    border-color: color-mix(in srgb, var(--line), var(--muted) 28%);
+    color: var(--ink);
+  }
+
+  .button-outline:hover {
+    background: var(--raised);
+    border-color: var(--accent);
+  }
+
+  .case-hero > .eyebrow {
+    margin-bottom: 1.125rem;
+    color: var(--accent);
+  }
+
+  .display {
+    font-size: clamp(3.6rem, 8.1vw, 7.75rem);
+    letter-spacing: -0.068em;
+    line-height: 0.94;
+  }
+
+  .case-lead {
+    color: var(--muted);
+    font-size: clamp(1.05rem, 1.65vw, 1.25rem);
+    line-height: 1.55;
+  }
+
+  .case-section {
+    border-top: 1px solid var(--line);
+    scroll-margin-top: 1.5rem;
+  }
+
+  .section-heading {
+    margin-block: 1.25rem 1.375rem;
+  }
+
+  .section-heading h2,
+  .case-section h2 {
+    font-size: clamp(1.7rem, 3.5vw, 2.75rem);
+  }
+
+  .case-prose {
+    max-width: 56ch;
+    color: var(--muted);
+    font-size: clamp(1.1rem, 2.1vw, 1.35rem);
+    line-height: 1.6;
+  }
+
+  .case-prose p + p,
+  .case-prose p + ul,
+  .case-prose ul + p {
+    margin-top: 1em;
+  }
+
+  .case-prose ul {
+    display: grid;
+    gap: 0.65em;
+    padding-left: 1.15em;
+    list-style: disc;
+  }
+
+  .case-prose strong {
+    color: var(--ink);
+  }
+
+  .case-hero {
+    padding-block: clamp(3.25rem, 8vw, 6rem) clamp(2rem, 5vw, 4rem);
+  }
+
+  .case-lead {
+    max-width: 38ch;
+  }
+
+  .case-meta {
+    margin-block: clamp(1.5rem, 4vw, 3rem);
+  }
+
+  .case-meta dt {
+    margin-bottom: 0.25rem;
+    color: var(--accent);
+  }
+
+  .case-meta dd {
+    font-weight: 600;
+  }
+
+  .case-cover {
+    padding: clamp(0.75rem, 5.5vw, 4.25rem);
+    border-radius: 1rem;
+    border: 1px solid var(--stage-line);
+    background: var(--stage);
+  }
+
+  .case-cover img {
+    width: 100%;
+    height: auto;
+    border-radius: 0.5rem;
+    box-shadow: 0 1rem 2.5rem color-mix(in srgb, var(--forest-shadow) 45%, transparent);
+  }
+
+  .case-section {
+    padding-block: clamp(2rem, 5vw, 4rem);
+  }
+
+  .case-section .section-heading {
+    margin-top: 0;
+  }
+
+  .workflow {
+    overflow: hidden;
+    border: 1px solid var(--line);
+    border-radius: 0.75rem;
+    background: var(--line);
+    counter-reset: care-step;
+    list-style: none;
+  }
+
+  .workflow li {
+    padding: 1.25rem;
+    background: var(--surface);
+    counter-increment: care-step;
+  }
+
+  .workflow li::before {
+    display: inline-grid;
+    width: 2rem;
+    height: 2rem;
+    margin-bottom: 1rem;
+    place-items: center;
+    border-radius: 100%;
+    background: var(--accent-fill);
+    color: var(--accent-ink);
+    content: counter(care-step);
+    font-size: 0.875rem;
+    font-weight: 700;
+  }
+
+  .workflow h3 {
+    margin-bottom: 0.4rem;
+    font-size: 1.25rem;
+  }
+
+  .workflow p,
+  .gallery-hint,
+  .screens figcaption span {
+    color: var(--muted);
+  }
+
+  .screen-preview {
+    display: grid;
+    aspect-ratio: 4 / 3;
+    padding: clamp(0.5rem, 2.5vw, 1.75rem);
+    place-items: center;
+    overflow: hidden;
+    border-radius: 0.75rem;
+    border: 1px solid var(--line);
+    background: var(--surface);
+    cursor: zoom-in;
+  }
+
+  .screen-preview:hover {
+    background: var(--raised);
+  }
+
+  .screen-preview img {
+    max-height: 100%;
+    width: 100%;
+    object-fit: contain;
+  }
+
+  .screens figcaption {
+    display: grid;
+    gap: 0.25rem;
+    padding-top: 0.65rem;
+  }
+
+  .screenshot-dialog {
+    --cta-bg: var(--mist);
+    --cta-ink: var(--forest-shadow);
+    --cta-hover: var(--cream);
+    width: min(94vw, 82rem);
+    max-height: 94vh;
+    margin: auto;
+    padding: clamp(0.75rem, 2vw, 1.5rem);
+    border-radius: 0.75rem;
+    border: 1px solid var(--stage-line);
+    background: var(--stage);
+    color: var(--cream);
+  }
+
+  .screenshot-dialog::backdrop {
+    background: color-mix(in srgb, var(--forest-shadow) 87%, transparent);
+  }
+
+  .dialog-bar {
+    margin-bottom: 0.75rem;
+  }
+
+  .dialog-bar h2 {
+    font-size: clamp(1.05rem, 2.5vw, 1.5rem);
+  }
+
+  .screenshot-dialog img {
+    width: 100%;
+    max-height: calc(94vh - 6rem);
+    object-fit: contain;
+  }
+
+  @media (prefers-reduced-motion: no-preference) {
+    .checkpoint[aria-current="location"] span {
+      animation: checkpoint-arrival 340ms ease-out;
+    }
+
+    .screenshot-dialog[open] {
+      animation: arrive 180ms ease-out both;
+    }
+  }
+
+  @keyframes arrive {
+    from { opacity: 0; transform: translateY(0.7rem); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+
+  @keyframes checkpoint-arrival {
+    from { box-shadow: 0 0 0 0.1rem var(--accent); }
+    to { box-shadow: 0 0 0 0.55rem transparent; }
+  }
+}

@@ -1,0 +1,205 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="J-R Rivera’s web design portfolio, featuring the iPawcus veterinary care capstone.">
+  <title>JRIVERA — Web Design Portfolio</title>
+  <link rel="icon" type="image/png" sizes="64x64" href="assets/favicon.png">
+  <link rel="stylesheet" href="portfolio.css">
+  <script src="script.js" defer></script>
+</head>
+<body id="top" class="portfolio-home">
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header route-header">
+    <nav class="shell portfolio-masthead" aria-label="Main navigation" data-portfolio-route>
+      <div class="masthead-start">
+        <a class="masthead-home" href="#top">Home</a>
+        <a class="checkpoint" href="#about"><span aria-hidden="true"></span>About</a>
+        <a class="checkpoint" href="#focus"><span aria-hidden="true"></span>Designs</a>
+      </div>
+      <a class="masthead-logo" href="#top" aria-label="JRIVERA home"><span aria-hidden="true">JR</span> JRIVERA</a>
+      <div class="masthead-end">
+        <a class="checkpoint" href="#workflow"><span aria-hidden="true"></span>Workflow</a>
+        <a class="checkpoint" href="#work"><span aria-hidden="true"></span>Work</a>
+        <a class="checkpoint" href="#contact"><span aria-hidden="true"></span>Contact</a>
+        <button class="theme-toggle" type="button" data-theme-toggle hidden></button>
+      </div>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section class="portfolio-hero" aria-labelledby="home-title">
+      <div class="hero-heading shell">
+        <p>Hello, I’m <em>J-R Rivera.</em></p>
+        <h1 id="home-title">Web Designer</h1>
+      </div>
+      <div class="hero-stage shell">
+        <p class="hero-description">I enjoy creating thoughtful, useful digital experiences around everyday tasks.</p>
+        <div class="hero-cutout">
+          <img src="assets/rivera-portrait-hero.png" width="1538" height="1628" alt="Portrait of J-R Rivera.">
+          <div class="hero-buttons flex flex-wrap justify-center gap-2">
+            <a class="button button-primary" href="#work">View my work</a>
+            <a class="button hero-button-secondary" href="#contact">Contact</a>
+          </div>
+        </div>
+        <p class="hero-feature"><strong>iPawcus</strong><span>Veterinary care capstone</span></p>
+      </div>
+    </section>
+
+    <section id="focus" class="designs-band" aria-labelledby="designs-title">
+      <div class="shell home-section">
+        <h2 id="designs-title">Designs</h2>
+        <div class="design-grid grid gap-5 md:grid-cols-3">
+          <a class="design-card" href="ipawcus.html">
+            <h3>Capstones</h3>
+            <img src="assets/landing-page.png" width="1832" height="1012" loading="lazy" alt="iPawcus veterinary care capstone">
+          </a>
+          <article class="design-card"><h3>Photoshops</h3></article>
+          <article class="design-card"><h3>Projects</h3></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="skills-band" id="skills" aria-labelledby="skills-title">
+      <header class="shell text-center">
+        <h2 id="skills-title">Skills &amp; <em>tools</em></h2>
+      </header>
+      <div class="shell skills-viewport" data-skills-viewport tabindex="0" role="region" aria-labelledby="skills-title">
+        <div class="skills-track">
+          <ul class="skill-list">
+            <li><img src="assets/skills/html5.svg" alt="" width="25" height="25">HTML</li>
+            <li><img src="assets/skills/css.svg" alt="" width="25" height="25">CSS</li>
+            <li><img src="assets/skills/javascript.svg" alt="" width="25" height="25">JavaScript</li>
+            <li><img src="assets/skills/react.svg" alt="" width="25" height="25">React</li>
+            <li><img src="assets/skills/php.svg" alt="" width="25" height="25">PHP</li>
+            <li><img src="assets/skills/mysql.svg" alt="" width="25" height="25">SQL</li>
+            <li><img src="assets/skills/adobephotoshop.svg" alt="" width="25" height="25">Photoshop</li>
+            <li><img src="assets/skills/firebase.svg" alt="" width="25" height="25">Firebase</li>
+            <li><img src="assets/skills/canva.svg" alt="" width="25" height="25">Canva</li>
+            <li><img src="assets/skills/json.svg" alt="" width="25" height="25">JSON</li>
+            <li><img src="assets/skills/github.svg" alt="" width="25" height="25">GitHub</li>
+            <li><img src="assets/skills/pixlr.svg" alt="" width="25" height="25">Pixlr</li>
+            <li><img src="assets/skills/openai.svg" alt="" width="25" height="25">Codex</li>
+            <li><img src="assets/skills/arduino.svg" alt="" width="25" height="25">Arduino</li>
+            <li><img src="assets/skills/microsoftexcel.svg" alt="" width="25" height="25">Excel</li>
+            <li><img src="assets/skills/microsoftpowerpoint.svg" alt="" width="25" height="25">PowerPoint</li>
+            <li><img src="assets/skills/microsoftword.svg" alt="" width="25" height="25">Word</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section id="workflow" class="shell home-section" aria-labelledby="workflow-title">
+      <h2 id="workflow-title" class="text-center">The iPawcus <em>care journey</em></h2>
+      <ol class="care-timeline">
+        <li><h3>Register a pet</h3><div><strong>Pet owners</strong><p>Create a profile and manage care records.</p></div></li>
+        <li><h3>Book a visit</h3><div><strong>Appointment calendar</strong><p>Check openings by service, clinic, and veterinarian.</p></div></li>
+        <li><h3>Clinic intake</h3><div><strong>Clinic teams</strong><p>Coordinate arrivals, queues, and billing.</p></div></li>
+        <li><h3>Care &amp; follow-up</h3><div><strong>Veterinarians</strong><p>Review visit history and document diagnoses and prescriptions.</p></div></li>
+      </ol>
+    </section>
+
+    <section id="about" class="about-band" aria-labelledby="about-title">
+      <div class="shell home-section grid items-center gap-8 md:grid-cols-[0.88fr_1fr] lg:gap-16">
+        <figure class="about-portrait">
+          <img src="assets/rivera-portrait.png" width="1200" height="896" loading="lazy" alt="">
+        </figure>
+        <div class="about-text">
+          <h2 id="about-title">About <em>me</em></h2>
+          <p>I’m particularly interested in how technology can improve everyday business operations through well-designed and efficient digital solutions. I enjoy understanding business workflows, identifying even the smallest operational needs, and translating them into practical website features. Through iPawcus, I gained experience exploring how different processes, such as pet-owner booking, clinic intake, and veterinary records, can be integrated into one system. I’m also interested in the balance between interface design, website performance, and creating a seamless experience across desktop and mobile platforms.</p>
+          <a class="button button-outline" href="#work">See my capstone</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="work" class="shell home-section" aria-labelledby="work-title">
+      <header class="section-intro flex flex-wrap items-end justify-between gap-5">
+        <h2 id="work-title">Selected <em>work</em></h2>
+        <a class="button button-primary" href="ipawcus.html">View case study</a>
+      </header>
+      <div class="project-gallery grid gap-5 md:grid-cols-2">
+        <a class="project-tile" href="ipawcus.html#public-page">
+          <img src="assets/landing-page.png" width="1832" height="1012" loading="lazy" alt="">
+          <strong>Public website</strong>
+        </a>
+        <a class="project-tile" href="ipawcus.html#appointment-calendar">
+          <img src="assets/booking-calendar.png" width="1372" height="1007" loading="lazy" alt="">
+          <strong>Appointment calendar</strong>
+        </a>
+      </div>
+      <div class="project-summary text-center">
+        <ul class="project-tags flex flex-wrap justify-center gap-2" aria-label="Project technologies">
+          <li>React</li><li>PHP</li><li>MySQL</li>
+        </ul>
+        <h3>iPawcus</h3>
+        <p>A veterinary care platform that connects pet owners and clinic teams from the first booking to clinical care and follow-up records.</p>
+      </div>
+    </section>
+
+    <section id="contact" class="shell home-section contact-callout text-center" aria-labelledby="contact-title">
+      <h2 id="contact-title">Have a project <em>in mind?</em></h2>
+      <div class="contact-links">
+        <a class="contact-card" href="mailto:lorenceolivera1039@icloud.com">
+          <span class="contact-label">Email</span>
+          <span class="contact-value">lorenceolivera1039@icloud.com</span>
+        </a>
+        <a class="contact-card" href="tel:+639912335939">
+          <span class="contact-label">Phone</span>
+          <span class="contact-value">+63 991 233 5939</span>
+        </a>
+      </div>
+      <p class="contact-action"><a class="button button-primary" href="assets/Rivera%20Portfolio.pdf" target="_blank" rel="noopener">View my CV</a></p>
+    </section>
+
+    <section class="shell home-section project-notes" aria-labelledby="notes-title">
+      <h2 id="notes-title">Inside the <em>capstone</em></h2>
+      <div class="notes-grid grid gap-6 md:grid-cols-3">
+        <a href="ipawcus.html#care-services">
+          <img src="assets/care-services.png" width="1821" height="1002" loading="lazy" alt="">
+          <h3>Finding the right care</h3>
+          <p>How the public site introduces the clinic’s services.</p>
+        </a>
+        <a href="ipawcus.html#appointment-calendar">
+          <img src="assets/booking-calendar.png" width="1372" height="1007" loading="lazy" alt="">
+          <h3>Choosing a time</h3>
+          <p>How service filters and available dates work together.</p>
+        </a>
+        <a href="ipawcus.html#owner-dashboard">
+          <img src="assets/pet-owner-dashboard.png" width="1805" height="1005" loading="lazy" alt="">
+          <h3>After the first booking</h3>
+          <p>How pet profiles and visit records fit into the workflow.</p>
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="portfolio-footer">
+    <div class="shell">
+      <div class="portfolio-footer-top flex flex-wrap items-center justify-between gap-5">
+        <h2>Let’s <em>connect.</em></h2>
+        <a class="button button-primary" href="#contact">Contact</a>
+      </div>
+      <div class="portfolio-footer-main grid gap-8 sm:grid-cols-[1.45fr_1fr_1fr]">
+        <div>
+          <a class="masthead-logo" href="#top" aria-label="JRIVERA home"><span aria-hidden="true">JR</span> JRIVERA</a>
+          <p>Web design portfolio by J-R Rivera.</p>
+        </div>
+        <nav aria-label="Footer navigation">
+          <h3>Explore</h3>
+          <a href="#about">About</a>
+          <a href="#skills">Skills &amp; tools</a>
+          <a href="#work">Work</a>
+        </nav>
+        <div>
+          <h3>iPawcus</h3>
+          <a href="ipawcus.html">Case study</a>
+          <a href="https://ipawcus.com/">Project website</a>
+        </div>
+      </div>
+      <div class="portfolio-footer-bottom"><a class="nav-link" href="#top">Back to top</a></div>
+    </div>
+  </footer>
+</body>
+</html>
